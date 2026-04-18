@@ -1,0 +1,10 @@
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.17
+# ML: your best_traffic.pt and best_plate.pt (Ultralytics YOLO)
+torch>=2.0.0
+ultralytics>=8.0.0
+opencv-python-headless>=4.8.0
+# Optional: license plate text extraction from cropped plate
+easyocr>=1.7.0
+Pillow>=10.0.0

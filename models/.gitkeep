@@ -1,0 +1,2 @@
+# Copy your best_traffic.pt and best_plate.pt here,
+# or set TRAFFIC_MODEL_PATH and PLATE_MODEL_PATH to their locations (e.g. Downloads).
